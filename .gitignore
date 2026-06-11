@@ -1,0 +1,12 @@
+# Ignora pastas do PyInstaller
+build/
+dist/
+*.spec
+
+# Ignora cache do Python
+__pycache__/
+*.pyc
+
+# Ignora ambientes virtuais (se tiver)
+venv/
+env/

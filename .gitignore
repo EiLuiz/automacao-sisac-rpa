@@ -1,12 +1,12 @@
-# Ignora pastas do PyInstaller
+# Pastas de compilação do PyInstaller
 build/
 dist/
 *.spec
+*.exe
 
-# Ignora cache do Python
+# Cache do Python
 __pycache__/
 *.pyc
 
-# Ignora ambientes virtuais (se tiver)
-venv/
-env/
+# Arquivos sensíveis (caso crie no futuro)
+*.env
